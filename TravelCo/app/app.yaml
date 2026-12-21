@@ -1,0 +1,15 @@
+# Task 12 - Databricks App configuration.
+# The serving endpoint name is read from this configuration via the
+# ENDPOINT_NAME env var - never hard-coded in app.py.
+# No tokens or secrets here: the app authenticates as its own service
+# principal through OAuth env vars injected by the Databricks Apps runtime.
+command:
+  - streamlit
+  - run
+  - app.py
+
+env:
+  - name: ENDPOINT_NAME
+    value: travelco-travel-assistant  # Task 11 agent serving endpoint
+  - name: REQUEST_TIMEOUT_SECONDS
+    value: "120"

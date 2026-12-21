@@ -1,0 +1,12 @@
+build/
+dist/
+__pycache__/
+*.egg-info
+.venv/
+scratch/**
+!scratch/README.md
+**/explorations/**
+**/!explorations/README.md
+experiments/
+resources/TravelCo Job.dbjob.json
+resources/[dev kiritjaink] TravelCo Job.dbjob.json
